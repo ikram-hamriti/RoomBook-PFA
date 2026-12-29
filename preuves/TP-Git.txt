@@ -43,3 +43,143 @@ PS>Stop-Transcript
 Fin de la transcription Windows PowerShell
 Heure de fin : 20261229160549
 **********************
+**********************
+Début de la transcription Windows PowerShell
+Heure de début : 20261229161227
+Nom d'utilisateur : DESKTOP-TMLR7JI\pc
+Utilisateur runAs :  DESKTOP-TMLR7JI\pc
+Nom de la configuration : 
+Ordinateur : DESKTOP-TMLR7JI (Microsoft Windows NT 10.0.26300.0)
+Application hôte : powershell.exe -NoExit -ExecutionPolicy Bypass -File C:\Users\pc\AppData\Local\Programs\IntelliJ IDEA\plugins\terminal\shell-integrations\powershell\powershell-integration.ps1
+ID de processus : 3344
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcription démarrée, le fichier de sortie est .\preuves\TP-Git.txt
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D504641]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA> ]1341;prompt_finished
+PS>git remote
+
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D504641]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA> ]1341;prompt_finished
+PS>git remote -v
+
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D504641]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA> ]1341;prompt_finished
+PS>git remote add origin https://github.com/ikram-hamriti/RoomBook-PFA.git
+
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D504641]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA> ]1341;prompt_finished
+PS>git remote -v
+
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D504641]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA> ]1341;prompt_finished
+PS>git remote -v
+
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D504641]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA> ]1341;prompt_finished
+PS>git remote show origin
+
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D504641]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA> ]1341;prompt_finished
+PS>git branch
+
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D504641]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA> ]1341;prompt_finished
+PS>git push -u origin develop
+
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D504641]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA> ]1341;prompt_finished
+PS>git branch -vv
+
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D504641]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA> ]1341;prompt_finished
+PS>git remote show origin
+
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D504641]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA> ]1341;prompt_finished
+PS>git status
+
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D504641]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA> ]1341;prompt_finished
+PS>git push --all origin
+
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D504641]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA> ]1341;prompt_finished
+PS>git branch -r
+
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D504641]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA> ]1341;prompt_finished
+PS>git branch -a
+
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D504641]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA> ]1341;prompt_finished
+PS>git ls-remote --heads origin
+
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D504641]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA> ]1341;prompt_finished
+PS>git fetch origin
+
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D504641]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA> ]1341;prompt_finished
+PS>git fetch --all
+
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D504641]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA> ]1341;prompt_finished
+PS>git status
+
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D504641]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA> ]1341;prompt_finished
+PS>git branch -vv
+
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D504641]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA> ]1341;prompt_finished
+PS>git branch
+
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D504641]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA> ]1341;prompt_finished
+PS>git status
+
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D504641]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA> ]1341;prompt_finished
+PS>git pull origin develop
+
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D504641]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA> ]1341;prompt_finished
+PS>git status
+
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D504641]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA> ]1341;prompt_finished
+PS>git log --oneline --graph --all
+
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D504641]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA> ]1341;prompt_finished
+PS>cd ..
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F7073]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops> ]1341;prompt_finished
+PS>git clone https://github.com/ikram-hamriti/RoomBook-PFA.git RoomBook-PFA-Clone
+
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F7073]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops> ]1341;prompt_finished
+PS>cd RoomBook-PFA-Clone
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D5046412D436C6F6E65]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA-Clone> ]1341;prompt_finished
+PS>git status
+
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D5046412D436C6F6E65]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA-Clone> ]1341;prompt_finished
+PS>git remote -v
+
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D5046412D436C6F6E65]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA-Clone> ]1341;prompt_finished
+PS>git branch
+
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D5046412D436C6F6E65]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA-Clone> ]1341;prompt_finished
+PS>git branch -a
+
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D5046412D436C6F6E65]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA-Clone> ]1341;prompt_finished
+PS>git log --oneline --graph --all
+
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D5046412D436C6F6E65]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA-Clone> ]1341;prompt_finished
+PS>cd ..
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F7073]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops> ]1341;prompt_finished
+PS>cd RoomBook-PFA
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D504641]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA> ]1341;prompt_finished
+PS>git switch develop
+
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D504641]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA> ]1341;prompt_finished
+PS>git status
+
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D504641]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA> ]1341;prompt_finished
+PS>Set-Content docs/stash-demo.txt "Temporary work for Git Stash"
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D504641]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA> ]1341;prompt_finished
+PS>git status
+
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D504641]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA> ]1341;prompt_finished
+PS>git diff
+
+]1341;command_finished;exit_code=0;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D504641]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA> ]1341;prompt_finished
+PS>git stash push -m "Save temporary documentation work"
+
+]1341;command_finished;exit_code=1;current_directory=433A5C55736572735C70635C4465736B746F705C35656D6520616E6E65655C6465766F70735C526F6F6D426F6F6B2D504641]1341;prompt_startedPS C:\Users\pc\Desktop\5eme annee\devops\RoomBook-PFA> ]1341;prompt_finished
+PS>Stop-Transcript
+**********************
+Fin de la transcription Windows PowerShell
+Heure de fin : 20261229162039
+**********************
