@@ -1,1 +1,3 @@
-Version A
+Get-Content docs/conflit-demo.txt
+git diff
+Version A + Version B
