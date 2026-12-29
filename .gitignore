@@ -1,0 +1,12 @@
+target/
+.env
+*.log
+.idea/
+.vscode/
+.DS_Store
+infra/.terraform/
+infra/*.tfstate
+infra/*.tfstate.*
+infra/plan.tfplan
+
+test-secret.txt

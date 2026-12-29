@@ -1,0 +1,2 @@
+environnement = "dev"
+port_adminer   = 8080
